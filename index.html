@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>bakery </title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  </head>
+  <body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand text-warning" href="index.html">My New Bakery</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link text-white" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white " href="#order">Contact</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-white"  href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Products
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+            <li><a class="dropdown-item" href="#">Cake</a></li>
+            <li><a class="dropdown-item" href="#">Bread</a></li>
+            
+            <li><a class="dropdown-item" href="#">Cupcakes</a></li>
+          </ul>
+        </li>
+       
+      </ul>
+      <form class="d-flex">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+        <button class="btn btn-outline-warning" type="submit">Search </button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+
+<!-- hero -->
+<section id="home"
+  class="d-flex align-items-center text-white text-center"
+  style="background: url('images/360_F_252311651_j4j5znWatcpwsXDzjgPJ0M8DzKD0lkoK.jpg') center/cover no-repeat; min-height: 100vh;">
+
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+
+        <h1 class="display-4 fw-bold">Fresh Bakes Every Day</h1>
+        <p class="lead">Delicious cakes, cookies & breads made with love.</p>
+        <a href="#products" class="btn btn-warning btn-lg mt-3 ">View Products</a>
+
+        
+
+      </div>
+    </div>
+  </div>
+
+</section>
+
+
+<!-- items-->
+<section id="products" class="py-5">
+  <div class="container">
+    <h2 class="text-center fw-bold mb-4">Our Specials Items</h2>
+
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="card h-100">
+          <img src="images/cake1.JPG"
+               class="card-img-top" alt="Cake">
+          <div class="card-body text-center">
+            <h5 class="card-title">Chocolate Cake</h5>
+            <p class="card-text">Rich, moist & creamy chocolate delight.</p>
+            <span class="badge bg-warning p-2 m-2">Rs. 1800</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100">
+          <img src="images/cupcake1.JPG"
+               class="card-img-top" alt="Cupcakes">
+          <div class="card-body text-center">
+            <h5 class="card-title">Cupcakes</h5>
+            <p class="card-text">Soft cupcakes with  frosting.</p>
+            <span class="badge bg-warning p-2 m-2">Rs. 900</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100">
+          <img src="images/bread1.JPG"
+               class="card-img-top" alt="Bread">
+          <div class="card-body text-center">
+            <h5 class="card-title">Fresh Bread</h5>
+            <p class="card-text">Warm & freshly baked every morning.</p>
+            <span class="badge bg-warning p-2 m-2">Rs. 350</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<div id="carouselExample" class="carousel slide">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="images/biscuits1.JPG" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="images/bread1.JPG" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="images/cupcake1.JPG" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<!-- ORDER FORM-->
+<section id="order" class="bg-light py-5">
+  <div class="container">
+    <h2 class="text-center fw-bold mb-4">Place Your Order</h2>
+
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+
+        <form>
+          <div class="mb-3">
+            <label class="form-label">Full Name</label>
+            <input type="text" class="form-control" placeholder="Enter your name">
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Email</label>
+            <input type="email" class="form-control" placeholder="Enter email">
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Select Product</label>
+            <select class="form-select">
+              <option>Chocolate Cake</option>
+              <option>Cupcakes</option>
+              <option>Fresh Bread</option>
+            </select>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Message</label>
+            <textarea class="form-control" rows="3"></textarea>
+          </div>
+
+          <button class="btn btn-warning w-100">Submit Order</button>
+        </form>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--footer-->
+<footer id="contact" class="bg-dark text-light py-4">
+  <div class="container text-center">
+    <p class="mb-1">&copy; 2026 My New Bakery</p>
+    <p class="mb-0"> Karachi |  +92 3150133319</p>
+  </div>
+
+</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
